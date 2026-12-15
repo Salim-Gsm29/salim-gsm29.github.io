@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050914">
+  <meta name="description" content="SALIM EXPERT — Assistance iPhone et iPad, assistance Apple ID, configuration, sauvegarde et dépannage logiciel. Contactez-nous sur WhatsApp.">
+  <title>SALIM EXPERT | Assistance iPhone & iPad</title>
+  <style>
+    :root{--bg:#050914;--panel:#0b1425;--line:#172846;--blue:#39c8ff;--orange:#ff8a1f;--green:#20ce70;--muted:#a9b7ca;--white:#f7f9ff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(circle at 80% 10%,#102449 0,transparent 28%),linear-gradient(180deg,#050914,#070d19 60%,#050914);color:var(--white);font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#050914eF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.08em}
+    .mark{width:42px;height:42px;border:2px solid var(--orange);border-radius:14px;display:grid;place-items:center;color:var(--blue);font-weight:900;box-shadow:0 0 22px #ff8a1f30}
+    nav{display:flex;gap:24px;color:var(--muted);font-size:14px}nav a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 20px;border-radius:14px;font-weight:800;border:1px solid transparent;transition:.2s}
+    .btn:hover{transform:translateY(-2px)}.btn-orange{background:linear-gradient(100deg,var(--orange),#ffb342);color:#15100a}.btn-green{background:var(--green);color:#04140c}.btn-outline{border-color:#315077;color:var(--white)}
+    .hero{padding:84px 0 60px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px;min-height:590px}
+    .eyebrow{color:var(--blue);font-size:12px;font-weight:900;letter-spacing:.22em;text-transform:uppercase}
+    h1{font-size:clamp(42px,6vw,76px);line-height:.99;letter-spacing:-.045em;margin:18px 0 22px}
+    h1 span{color:var(--blue)}.lead{font-size:clamp(17px,2vw,21px);line-height:1.65;color:var(--muted);max-width:610px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .visual{min-height:390px;display:grid;place-items:center;position:relative}
+    .orbit{width:min(360px,78vw);aspect-ratio:1;border:1px dashed #2f67bb;border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 70px #1a73d220}
+    .orbit:before,.orbit:after{content:"";position:absolute;border-radius:50%;border:7px solid transparent;width:74%;height:74%;border-top-color:var(--orange);border-right-color:var(--blue);transform:rotate(28deg)}
+    .orbit:after{width:56%;height:56%;border-width:5px;border-top-color:var(--blue);border-right-color:var(--orange);transform:rotate(205deg)}
+    .core{z-index:1;width:40%;aspect-ratio:1;border:2px solid var(--orange);border-radius:50%;display:grid;place-items:center;text-align:center;background:#081426}
+    .core strong{font-size:32px;letter-spacing:.08em}.core small{display:block;color:var(--orange);font-size:11px;margin-top:6px}
+    section{padding:64px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 34px}.section-head h2{font-size:clamp(28px,4vw,42px);margin:10px 0}.section-head p{color:var(--muted);line-height:1.6}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#0d192b,#08111f);border:1px solid var(--line);border-radius:20px;padding:24px;min-height:205px}
+    .ico{width:44px;height:44px;border-radius:13px;background:#102746;color:var(--blue);display:grid;place-items:center;font-size:22px;margin-bottom:18px}
+    .card h3{margin:0 0 10px;font-size:19px}.card p{color:var(--muted);line-height:1.55;margin:0;font-size:14px}
+    .how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{border-left:2px solid var(--blue);padding:10px 18px}.step b{color:var(--orange);font-size:13px}.step h3{margin:8px 0}.step p{color:var(--muted);line-height:1.5;font-size:14px}
+    .cta{background:linear-gradient(110deg,#0d2340,#0b182b);border:1px solid #1e426d;border-radius:26px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .cta h2{margin:0 0 8px;font-size:clamp(24px,3vw,34px)}.cta p{margin:0;color:var(--muted)}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .float{position:fixed;right:18px;bottom:18px;z-index:8;box-shadow:0 8px 30px #0008}
+    @media(max-width:760px){.nav{height:66px}nav{display:none}.hero{grid-template-columns:1fr;padding:58px 0 30px;gap:12px}.visual{min-height:300px}.cards{grid-template-columns:1fr}.how{grid-template-columns:1fr}.cta{align-items:flex-start;flex-direction:column}.float{left:14px;right:14px}.float .btn{width:100%}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#accueil"><span class="mark">SE</span><span>SALIM EXPERT</span></a>
+  <nav><a href="#services">Services</a><a href="#fonctionnement">Comment ça marche</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-outline" href="#services">Découvrir</a>
+</div></header>
+<main>
+  <div class="wrap hero" id="accueil">
+    <div>
+      <div class="eyebrow">Assistance iPhone & iPad</div>
+      <h1>Votre univers Apple, <span>entre de bonnes mains.</span></h1>
+      <p class="lead">Un accompagnement clair pour vos besoins Apple : assistance Apple ID, configuration, sauvegarde, restauration et dépannage logiciel.</p>
+      <div class="actions">
+        <a class="btn btn-orange" href="#services">Voir les services <span>→</span></a>
+        <a class="btn btn-green" href="https://wa.me/2290164166018?text=Bonjour%20SALIM%20EXPERT%2C%20je%20souhaite%20des%20informations%20sur%20vos%20services." target="_blank" rel="noopener">Commander sur WhatsApp</a>
+      </div>
+    </div>
+    <div class="visual" aria-label="Illustration graphique SALIM EXPERT">
+      <div class="orbit"><div class="core"><div><strong>SE</strong><small>ASSISTANCE APPLE</small></div></div></div>
+    </div>
+  </div>
+
+  <section id="services"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Nos prestations</div><h2>Des solutions pour vos appareils Apple</h2><p>Choisissez le service dont vous avez besoin et contactez-nous pour expliquer votre situation.</p></div>
+    <div class="cards">
+      <article class="card"><div class="ico"></div><h3>Assistance Apple ID</h3><p>Accompagnement pour les questions de compte Apple, d’accès et de récupération selon les procédures disponibles.</p></article>
+      <article class="card"><div class="ico">⚙</div><h3>Configuration iPhone & iPad</h3><p>Aide à la mise en route, aux réglages et à la configuration de votre appareil.</p></article>
+      <article class="card"><div class="ico">☁</div><h3>Sauvegarde & restauration</h3><p>Conseils et assistance pour sauvegarder ou restaurer vos données avec les outils adaptés.</p></article>
+      <article class="card"><div class="ico">⌘</div><h3>Dépannage logiciel</h3><p>Accompagnement pour les mises à jour, les erreurs logicielles et les problèmes de fonctionnement.</p></article>
+      <article class="card"><div class="ico">▣</div><h3>Assistance iTunes</h3><p>Aide pour les opérations de sauvegarde, de mise à jour et de restauration via ordinateur.</p></article>
+      <article class="card"><div class="ico">✦</div><h3>Conseil & diagnostic</h3><p>Décrivez votre problème afin d’obtenir une première orientation et de connaître les prochaines étapes.</p></article>
+    </div>
+  </div></section>
+
+  <section id="fonctionnement"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Simple et direct</div><h2>Comment commander ?</h2><p>Un parcours facile, depuis votre téléphone.</p></div>
+    <div class="how">
+      <div class="step"><b>ÉTAPE 01</b><h3>Choisissez un service</h3><p>Parcourez les prestations et identifiez votre besoin.</p></div>
+      <div class="step"><b>ÉTAPE 02</b><h3>Écrivez sur WhatsApp</h3><p>Expliquez le modèle de votre appareil et le problème rencontré.</p></div>
+      <div class="step"><b>ÉTAPE 03</b><h3>Recevez les indications</h3><p>Nous échangeons avec vous sur la prise en charge et les modalités.</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="cta"><div><div class="eyebrow">Besoin d'aide ?</div><h2>Parlons de votre appareil.</h2><p>Contactez SALIM EXPERT directement sur WhatsApp.</p></div>
+      <a class="btn btn-green" href="https://wa.me/2290164166018?text=Bonjour%20SALIM%20EXPERT%2C%20je%20souhaite%20passer%20une%20commande." target="_blank" rel="noopener">💬 Commander maintenant</a>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> SALIM EXPERT. Tous droits réservés.</span><span>Assistance iPhone & iPad · Contact WhatsApp : +229 01 64 16 60 18</span></div></footer>
+<div class="float"><a class="btn btn-green" href="https://wa.me/2290164166018?text=Bonjour%20SALIM%20EXPERT%2C%20j'aimerais%20commander." target="_blank" rel="noopener">💬 Commander sur WhatsApp</a></div>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
